@@ -1889,6 +1889,10 @@ a {
   width: 2.5rem;
 }
 
+.w-11{
+  width: 2.75rem;
+}
+
 .w-12{
   width: 3rem;
 }
@@ -1907,6 +1911,10 @@ a {
 
 .w-4{
   width: 1rem;
+}
+
+.w-44{
+  width: 11rem;
 }
 
 .w-5{
@@ -2193,6 +2201,10 @@ a {
 
 .snap-start{
   scroll-snap-align: start;
+}
+
+.scroll-mt-32{
+  scroll-margin-top: 8rem;
 }
 
 .list-none{
